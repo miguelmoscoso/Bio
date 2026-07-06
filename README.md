@@ -12,7 +12,7 @@ A clean, responsive personal portfolio site built with plain HTML, CSS, and Java
 │   └── Miguel-Moscoso-Resume.pdf   # Linked by the "Download Resume" button
 ├── images/
 │   ├── Moscoso_Miguel.jpg          # Hero photo
-│   └── moscoso-express-logo.svg    # Company logo (recreated as SVG — replace with original file anytime)
+│   └── moscoso-express-logo.png    # Company logo
 └── README.md
 ```
 
@@ -29,7 +29,7 @@ All paths in the site are relative, so it works in a subdirectory or at the root
 ## How to Replace Images
 
 - **Hero photo**: replace `images/Moscoso_Miguel.jpg` with a new file of the same name, or update the `src` on the `.hero-photo` img in `index.html`.
-- **Company logo**: replace `images/moscoso-express-logo.svg` with your original logo file (update the `src` in the About section if the filename changes).
+- **Company logo**: replace `images/moscoso-express-logo.png` with a new file of the same name (or update the `src` in the About section).
 
 ## How to Update Resume Information
 
